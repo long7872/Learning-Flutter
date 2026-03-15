@@ -1,0 +1,2 @@
+[2026-03-07 20:48:52.951088 - errors] WARNING: ClientException with SocketException: Failed host lookup: 'en.wikipedia.org' (OS Error: No such host is known.
+, errno = 11001), uri=https://en.wikipedia.org/w/api.php?action=opensearch&format=json&search=cat 
